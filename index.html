@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zenith Store</title>
+<meta name="description" content="Zenith Store - download Android apps directly.">
+<meta name="theme-color" content="#0b0b10">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797594562">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="blob b1"></div><div class="blob b2"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="./"><span class="mark">Z</span><span>Zenith Store</span></a>
+  <button id="lang" class="lang" type="button">EN</button>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Zenith Store</h1>
+    <p data-i="sub"></p>
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <input id="q" type="search" autocomplete="off" data-ph="search">
+    </div>
+  </section>
+
+  <section class="wrap">
+    <div id="chips" class="chips"></div>
+    <div id="count" class="count"></div>
+    <div id="grid" class="grid"></div>
+    <div id="empty" class="empty" hidden></div>
+  </section>
+</main>
+
+<div id="modal" class="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <button id="close" class="x" type="button" aria-label="Close">&times;</button>
+    <div class="m-head">
+      <div id="m-icon" class="icon big"></div>
+      <div>
+        <h2 id="m-name"></h2>
+        <div id="m-cat" class="tag"></div>
+      </div>
+    </div>
+    <p id="m-desc" class="m-desc"></p>
+    <dl class="info">
+      <div><dt data-i="ver"></dt><dd id="m-ver"></dd></div>
+      <div><dt data-i="size"></dt><dd id="m-size"></dd></div>
+      <div><dt data-i="upd"></dt><dd id="m-date"></dd></div>
+      <div><dt data-i="dls"></dt><dd id="m-dl"></dd></div>
+    </dl>
+    <a id="m-get" class="btn" href="#" download></a>
+    <button id="m-share" class="btn ghost" type="button"></button>
+    <small class="note" data-i="note"></small>
+  </div>
+</div>
+
+<footer class="foot">
+  <div class="links">
+    <a href="privacy.html" data-i="priv"></a>
+    <a href="mailto:your-email@example.com" data-i="contact"></a>
+  </div>
+  <p>&copy; Zenith Store</p>
+</footer>
+
+<script src="script.js?v=1797594562"></script>
+</body>
+</html>
