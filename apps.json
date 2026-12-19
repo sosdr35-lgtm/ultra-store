@@ -1,18 +1,12 @@
-{
-  "owner": "sosdr35-lgtm",
-  "repo": "ultra-store",
-  "apps": [
-    {
-      "id": "ultra-send",
-      "name": "Ultra Send",
-      "version": "1.0",
-      "category": "Tools",
-      "desc": "Transfer files between Android phones over Wi-Fi",
-      "icon": "",
-      "apk": "https://github.com/sosdr35-lgtm/ultra-store/releases/download/ultra-send-v1.0/ultra-send.apk",
-      "size": 246780,
-      "tag": "ultra-send-v1.0",
-      "date": "2026-12-18"
-    }
-  ]
-}
+[
+  {
+    "name": "Ultra Send",
+    "package": "com.ultrashare.pro",
+    "desc": "نقل سريع وسهل للملفات بين أجهزة أندرويد عبر Wi-Fi أو الهوت سبوت، بدون إنترنت.",
+    "icon": "📲",
+    "category": "أدوات",
+    "version": "1.0",
+    "tag": "ultra-send-v1.0",
+    "file": "ultra-send.apk"
+  }
+]
